@@ -214,7 +214,7 @@
       # settings = {};
     };
 
-    orgmode.enable = true;
+    # orgmode.enable = true;
 
     ##############################
 

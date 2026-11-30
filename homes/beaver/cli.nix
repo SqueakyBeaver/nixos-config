@@ -6,6 +6,7 @@
 }: {
   home.packages = with pkgs; [
     miktex
+    ffmpeg-full
   ];
 
   programs = {
